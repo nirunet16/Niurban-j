@@ -1,2 +1,0 @@
-# Niurban-j
-Job Portfolio 
