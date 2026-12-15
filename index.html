@@ -6,117 +6,365 @@
 <title>Niruban Jeyamohan | Cloud & IT Operations</title>
 
 <style>
-body{
+*{
     margin:0;
-    font-family:Arial, sans-serif;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
     background:#0f172a;
-    color:white;
+    color:#f8fafc;
+    line-height:1.6;
 }
 
-.hero{
+header{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
     text-align:center;
-    padding:100px 20px;
+    padding:20px;
+    background:linear-gradient(135deg,#0f172a,#1e293b);
 }
 
-.hero h1{
-    font-size:3rem;
+header h1{
+    font-size:4rem;
     color:#38bdf8;
 }
 
-.section{
-    max-width:1000px;
+header h2{
+    color:#94a3b8;
+    margin-top:10px;
+}
+
+header p{
+    max-width:800px;
+    margin-top:20px;
+}
+
+.btn{
+    display:inline-block;
+    margin:15px 10px;
+    padding:12px 25px;
+    background:#0284c7;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+}
+
+section{
+    max-width:1200px;
     margin:auto;
-    padding:60px 20px;
+    padding:80px 20px;
+}
+
+h3{
+    font-size:2rem;
+    margin-bottom:25px;
+    color:#38bdf8;
 }
 
 .card{
     background:#1e293b;
-    padding:20px;
-    border-radius:10px;
-    margin:15px 0;
+    padding:25px;
+    border-radius:12px;
+    margin-bottom:20px;
+    border-left:4px solid #38bdf8;
 }
 
-.skills span{
-    display:inline-block;
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.skill{
     background:#0284c7;
-    padding:8px 12px;
-    margin:5px;
-    border-radius:20px;
+    padding:10px 15px;
+    border-radius:25px;
+}
+
+.timeline-item{
+    background:#1e293b;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:12px;
+}
+
+.timeline-item h4{
+    color:#60a5fa;
+}
+
+.project{
+    background:#1e293b;
+    padding:25px;
+    border-radius:12px;
+    margin-bottom:20px;
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    background:#020617;
+}
+
+ul{
+    padding-left:25px;
 }
 
 a{
     color:#38bdf8;
-    text-decoration:none;
 }
 </style>
 </head>
 
 <body>
 
-<div class="hero">
-    <h1>Niruban Jeyamohan</h1>
-    <h3>Application Support Specialist | Cloud & IT Operations</h3>
-    <p>Azure • OpenShift • Jenkins • PostgreSQL • Grafana • DevOps</p>
+<header>
+
+<h1>Niruban Jeyamohan</h1>
+
+<h2>Application Support Specialist | Cloud & IT Operations Engineer</h2>
+
+<p>
+Experienced IT professional with 10+ years of expertise in cloud operations,
+enterprise application support, production management, CI/CD automation,
+database administration, monitoring solutions and cloud migration projects.
+</p>
+
+<div>
+<a href="Niruban_Jeyamohan_Modern_CV.pdf" class="btn">
+Download Resume
+</a>
+
+<a href="https://linkedin.com/in/nirubanj" target="_blank" class="btn">
+LinkedIn
+</a>
 </div>
 
-<div class="section">
-    <h2>About Me</h2>
-    <p>
-        IT professional with 10+ years of experience in cloud management,
-        application support, CI/CD pipelines, automation, databases, and
-        enterprise operations.
-    </p>
+</header>
+
+<section>
+
+<h3>About Me</h3>
+
+<div class="card">
+
+<p>
+I specialize in supporting business-critical enterprise applications,
+cloud infrastructure, deployment automation and database management.
+
+My experience includes Azure, OpenShift, AWS, Jenkins, GitHub Actions,
+PostgreSQL, Oracle SQL, Splunk, Grafana and Linux administration.
+
+Over the last decade I have worked in multinational environments
+supporting large-scale enterprise systems, implementing cloud migrations,
+improving monitoring capabilities and automating operational processes.
+</p>
+
 </div>
 
-<div class="section">
-    <h2>Technical Skills</h2>
+</section>
 
-    <div class="skills">
-        <span>Azure</span>
-        <span>OpenShift</span>
-        <span>AWS</span>
-        <span>AKS</span>
-        <span>Jenkins</span>
-        <span>GitHub Actions</span>
-        <span>PostgreSQL</span>
-        <span>Oracle SQL</span>
-        <span>Grafana</span>
-        <span>Splunk</span>
-        <span>Linux</span>
-        <span>Python</span>
-    </div>
+<section>
+
+<h3>Technical Skills</h3>
+
+<div class="skills">
+
+<div class="skill">Azure</div>
+<div class="skill">OpenShift</div>
+<div class="skill">AWS</div>
+<div class="skill">AKS</div>
+<div class="skill">Jenkins</div>
+<div class="skill">GitHub Actions</div>
+<div class="skill">PostgreSQL</div>
+<div class="skill">Oracle SQL</div>
+<div class="skill">Grafana</div>
+<div class="skill">Splunk</div>
+<div class="skill">Linux</div>
+<div class="skill">Windows</div>
+<div class="skill">Shell Scripting</div>
+<div class="skill">Python</div>
+<div class="skill">IBM MQ</div>
+<div class="skill">JIRA</div>
+
 </div>
 
-<div class="section">
-    <h2>Experience</h2>
+</section>
 
-    <div class="card">
-        <h3>DHL IT Services</h3>
-        <p>Application Support Specialist (2021-Present)</p>
-    </div>
+<section>
 
-    <div class="card">
-        <h3>Google Vendor</h3>
-        <p>IT Support Specialist (2017-2019)</p>
-    </div>
+<h3>Professional Experience</h3>
 
-    <div class="card">
-        <h3>Datacom</h3>
-        <p>Technical Engineer</p>
-    </div>
+<div class="timeline-item">
+
+<h4>DHL IT Services</h4>
+
+<strong>Application Support Specialist | 2021 - Present</strong>
+
+<ul>
+<li>Application support for business-critical systems</li>
+<li>Azure and OpenShift administration</li>
+<li>Production deployment management</li>
+<li>PostgreSQL and Oracle database changes</li>
+<li>Grafana and Splunk monitoring</li>
+<li>CI/CD implementation using Jenkins and GitHub Actions</li>
+<li>Root cause analysis and incident management</li>
+<li>UAT and production support activities</li>
+</ul>
+
 </div>
 
-<div class="section">
-    <h2>Contact</h2>
+<div class="timeline-item">
 
-    <p>Email: nirunet16@live.com</p>
-    <p>
-        LinkedIn:
-        <a href="https://linkedin.com/in/nirubanj">
-            linkedin.com/in/nirubanj
-        </a>
-    </p>
+<h4>Datacom</h4>
+
+<strong>Technical Engineer | 2019 - 2020</strong>
+
+<ul>
+<li>Infrastructure support and administration</li>
+<li>Backup and recovery management</li>
+<li>Microsoft 365 support</li>
+<li>Vendor and SLA management</li>
+</ul>
+
 </div>
+
+<div class="timeline-item">
+
+<h4>Google Vendor</h4>
+
+<strong>IT Support Specialist | 2017 - 2019</strong>
+
+<ul>
+<li>Google Street View technical support</li>
+<li>Dell PowerEdge R720 administration</li>
+<li>Linux image testing and validation</li>
+<li>Automation and scripting solutions</li>
+</ul>
+
+</div>
+
+<div class="timeline-item">
+
+<h4>Synoedge</h4>
+
+<strong>BIM Application Support | 2016 - 2017</strong>
+
+<ul>
+<li>Autodesk application support</li>
+<li>AWS EC2 administration</li>
+<li>Website and domain management</li>
+<li>G-Suite administration</li>
+</ul>
+
+</div>
+
+</section>
+
+<section>
+
+<h3>Key Projects</h3>
+
+<div class="project">
+
+<h4>Cloud Migration Initiative</h4>
+
+<p>
+Supported migration from OpenShift to Azure AKS while improving
+reliability, scalability and operational efficiency.
+</p>
+
+</div>
+
+<div class="project">
+
+<h4>Oracle to PostgreSQL Migration</h4>
+
+<p>
+Executed database migration activities supporting modernization
+of enterprise platforms.
+</p>
+
+</div>
+
+<div class="project">
+
+<h4>Grafana Monitoring Transformation</h4>
+
+<p>
+Migrated monitoring solutions and improved system observability
+for production environments.
+</p>
+
+</div>
+
+<div class="project">
+
+<h4>Cloud Testing Environment</h4>
+
+<p>
+Built testing platforms integrating IBM RIT, Jenkins and GitHub
+automation pipelines.
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h3>Education & Certifications</h3>
+
+<div class="card">
+
+<ul>
+<li>BSc (Hons) Information Technology - Networking Specialization</li>
+<li>Diploma in Multimedia Designing</li>
+<li>Microsoft Technology Associate (MTA)</li>
+</ul>
+
+</div>
+
+</section>
+
+<section>
+
+<h3>Languages</h3>
+
+<div class="card">
+
+English - Professional<br>
+Tamil - Native<br>
+German - Basic
+
+</div>
+
+</section>
+
+<section>
+
+<h3>Contact</h3>
+
+<div class="card">
+
+<p>Email: nirunet16@live.com</p>
+<p>LinkedIn: https://linkedin.com/in/nirubanj</p>
+<p>Location: Malaysia</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Niruban Jeyamohan</p>
+
+</footer>
 
 </body>
 </html>
